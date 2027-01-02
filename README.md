@@ -8,5 +8,7 @@ just do make all, or make packed if you want the compressed elf.
 
 ## Thanks to:
 the ps2dev team for making the sdk
+
 toby fox for making undertale
+
 me for actually finishing this

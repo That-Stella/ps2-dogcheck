@@ -9,10 +9,7 @@
 #include <audsrv.h>
 #include <sbv_patches.h>
 
-#include "dogdance_1.c"
-#include "dogdance_2.c"
-#include "dogdance_mus.c"
-#include "aud_drv.c"
+#include "assets.c"
 
 u32 dogclut[256] __attribute__((aligned(16))) = {
 	[0]   = 0x80000000,
